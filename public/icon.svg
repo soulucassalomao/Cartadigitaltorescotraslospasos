@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" fill="none">
+  <rect width="512" height="512" rx="112" fill="#FAF9F6"/>
+  <circle cx="256" cy="256" r="210" fill="#F2B705" fill-opacity="0.18"/>
+  <path d="M52 372C96 350 132 394 176 372C220 350 256 394 300 372C344 350 380 394 424 372C446 361 460 364 460 364" stroke="#F2B705" stroke-width="16" stroke-linecap="round"/>
+  <path d="M180 226H316V294C316 331.555 285.555 362 248 362C210.445 362 180 331.555 180 294V226Z" stroke="#1C1B19" stroke-width="18" stroke-linejoin="round" fill="#FFFFFF"/>
+  <path d="M316 244H340C356.569 244 370 257.431 370 274C370 290.569 356.569 304 340 304H316" stroke="#1C1B19" stroke-width="18" stroke-linecap="round"/>
+  <path d="M214 186C214 166 236 164 236 144C236 130 222 122 222 122" stroke="#1C1B19" stroke-width="14" stroke-linecap="round"/>
+  <path d="M254 186C254 166 276 164 276 144C276 130 262 122 262 122" stroke="#F2B705" stroke-width="14" stroke-linecap="round"/>
+  <path d="M294 186C294 166 312 164 312 146" stroke="#1C1B19" stroke-width="14" stroke-linecap="round"/>
+  <text x="248" y="314" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-weight="800" font-size="68" fill="#1C1B19">T</text>
+</svg>

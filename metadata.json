@@ -1,0 +1,6 @@
+{
+  "name": "TORESCO · Cafecito en Tras los Pasos",
+  "description": "Carta digital interactiva de TORESCO, cafecito de especialidad en Tras los Pasos. Café de especialidad, opciones frías, pastelería artesanal, opciones saladas y combos.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

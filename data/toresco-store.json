@@ -1,0 +1,2327 @@
+{
+  "menu": {
+    "updatedAt": "2026-11-26T00:00:00.000Z",
+    "storeInfo": {
+      "name": "TORESCO",
+      "subtitle": {
+        "es": "Cafecito en Tras los Pasos",
+        "pt": "Cafeteria em Tras los Pasos",
+        "en": "Café at Tras los Pasos"
+      },
+      "slogan": {
+        "es": "Que la inspiración te encuentre con un café",
+        "pt": "Que a inspiração te encontre com um café",
+        "en": "May inspiration find you with a coffee"
+      },
+      "emojiEquation": "☹ + ☕ = ☺",
+      "communityText": {
+        "es": "¿Ya visitaste @torescocafe? Sumate a la comunidad de apasionados por el café.",
+        "pt": "Já visitou o @torescocafe? Junte-se à comunidade de apaixonados por café.",
+        "en": "Have you visited @torescocafe yet? Join our community of coffee lovers."
+      },
+      "veganGlutenNote": {
+        "es": "Opciones veganas y sin gluten (consultar opciones)",
+        "pt": "Opções veganas e sem glúten (consultar opções)",
+        "en": "Vegan and gluten-free options available (ask our baristas)"
+      },
+      "logoUrl": "/icon.svg",
+      "whatsapp": "+54 9 376 489-7132",
+      "deliveryUrl": "https://wa.me/5493764897132?text=Hola%20TORESCO!%20Quisiera%20pedir%20delivery%20%E2%98%95",
+      "address": "Librería Tras los Pasos · Posadas, Misiones",
+      "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Tras+los+Pasos+Posadas+Misiones",
+      "instagram": "torescocafe",
+      "googleReviewsUrl": "https://www.google.com/search?q=TORESCO+Cafecito+Tras+los+Pasos+Posadas+opiniones",
+      "wifiNetwork": "TRAS LOS PASOS CLIENTES",
+      "wifiPassword": "tlpasos1946",
+      "eventsTitle": {
+        "es": "Toresco en tus eventos",
+        "pt": "Toresco nos seus eventos",
+        "en": "Toresco at your events"
+      },
+      "eventsServices": [
+        {
+          "es": "Barra de café",
+          "pt": "Bar de café",
+          "en": "Specialty coffee bar"
+        },
+        {
+          "es": "Helados con Toppings",
+          "pt": "Sorvetes com Toppings",
+          "en": "Ice cream with toppings"
+        }
+      ],
+      "timezone": "America/Argentina/Buenos_Aires",
+      "currencySymbol": "$",
+      "schedule": [
+        {
+          "day": 0,
+          "closed": true,
+          "shifts": []
+        },
+        {
+          "day": 1,
+          "closed": false,
+          "shifts": [
+            {
+              "open": "08:30",
+              "close": "12:30"
+            },
+            {
+              "open": "16:30",
+              "close": "21:00"
+            }
+          ]
+        },
+        {
+          "day": 2,
+          "closed": false,
+          "shifts": [
+            {
+              "open": "08:30",
+              "close": "12:30"
+            },
+            {
+              "open": "16:30",
+              "close": "21:00"
+            }
+          ]
+        },
+        {
+          "day": 3,
+          "closed": false,
+          "shifts": [
+            {
+              "open": "08:30",
+              "close": "12:30"
+            },
+            {
+              "open": "16:30",
+              "close": "21:00"
+            }
+          ]
+        },
+        {
+          "day": 4,
+          "closed": false,
+          "shifts": [
+            {
+              "open": "08:30",
+              "close": "12:30"
+            },
+            {
+              "open": "16:30",
+              "close": "21:00"
+            }
+          ]
+        },
+        {
+          "day": 5,
+          "closed": false,
+          "shifts": [
+            {
+              "open": "08:30",
+              "close": "12:30"
+            },
+            {
+              "open": "16:30",
+              "close": "21:00"
+            }
+          ]
+        },
+        {
+          "day": 6,
+          "closed": false,
+          "shifts": [
+            {
+              "open": "09:00",
+              "close": "13:00"
+            },
+            {
+              "open": "16:30",
+              "close": "21:00"
+            }
+          ]
+        }
+      ]
+    },
+    "categories": [
+      {
+        "id": "cat-cafe",
+        "group": "bebidas",
+        "icon": "☕",
+        "sortOrder": 1,
+        "visible": true,
+        "name": {
+          "es": "Café de especialidad",
+          "pt": "Café de especialidade",
+          "en": "Specialty Coffee"
+        },
+        "subtitle": {
+          "es": "Granos seleccionados · Preparación artesanal en barra",
+          "pt": "Grãos selecionados · Preparo artesanal no balcão",
+          "en": "Selected beans · Handcrafted at the espresso bar"
+        }
+      },
+      {
+        "id": "cat-frias",
+        "group": "bebidas",
+        "icon": "❄️",
+        "sortOrder": 2,
+        "visible": true,
+        "name": {
+          "es": "Opciones Frías",
+          "pt": "Opções Geladas",
+          "en": "Iced & Cold Options"
+        },
+        "subtitle": {
+          "es": "Cafés fríos, jugos naturales, licuados y más",
+          "pt": "Cafés gelados, sucos naturais, vitaminas e mais",
+          "en": "Iced coffees, fresh juices, smoothies and more"
+        }
+      },
+      {
+        "id": "cat-infusiones",
+        "group": "bebidas",
+        "icon": "🫖",
+        "sortOrder": 3,
+        "visible": true,
+        "name": {
+          "es": "Infusiones",
+          "pt": "Infusões e Chás",
+          "en": "Teas & Infusions"
+        },
+        "subtitle": {
+          "es": "Hebras seleccionadas y clásicos argentinos",
+          "pt": "Folhas selecionadas e clássicos da casa",
+          "en": "Loose-leaf blends and Argentine classics"
+        }
+      },
+      {
+        "id": "cat-pasteleria",
+        "group": "comida",
+        "icon": "🥐",
+        "sortOrder": 4,
+        "visible": true,
+        "name": {
+          "es": "Pastelería",
+          "pt": "Confeitaria",
+          "en": "Pastry & Sweets"
+        },
+        "subtitle": {
+          "es": "Opciones veganas y sin gluten (consultar opciones)",
+          "pt": "Opções veganas e sem glúten (consultar opções)",
+          "en": "Vegan and gluten-free options available (ask staff)"
+        }
+      },
+      {
+        "id": "cat-saladas",
+        "group": "comida",
+        "icon": "🥪",
+        "sortOrder": 5,
+        "visible": true,
+        "name": {
+          "es": "Opciones Saladas",
+          "pt": "Opções Salgadas",
+          "en": "Savory Bites"
+        },
+        "subtitle": {
+          "es": "Tostados artesanales, mbeyú y chipitas recién hechas",
+          "pt": "Mistos quentes artesanais, mbeyú e chipitas quentinhas",
+          "en": "Artisan toasties, mbeyú and warm cheese chipitas"
+        }
+      },
+      {
+        "id": "cat-combos",
+        "group": "especiales",
+        "icon": "📖",
+        "sortOrder": 6,
+        "visible": true,
+        "name": {
+          "es": "Combos",
+          "pt": "Combos",
+          "en": "Combos"
+        },
+        "subtitle": {
+          "es": "Combinaciones pensadas para acompañar tu lectura",
+          "pt": "Combinações pensadas para acompanhar sua leitura",
+          "en": "Curated pairings made to go with your reading"
+        }
+      },
+      {
+        "id": "cat-coffeeshop",
+        "group": "especiales",
+        "icon": "🛍️",
+        "sortOrder": 7,
+        "visible": true,
+        "name": {
+          "es": "Coffee Shop",
+          "pt": "Coffee Shop",
+          "en": "Coffee Shop"
+        },
+        "subtitle": {
+          "es": "Llevate la experiencia Toresco a tu casa",
+          "pt": "Leve a experiência Toresco para casa",
+          "en": "Take the Toresco experience home with you"
+        }
+      }
+    ],
+    "promos": [
+      {
+        "id": "promo-entre-paginas",
+        "title": {
+          "es": "Combo Entre páginas",
+          "pt": "Combo Entre páginas",
+          "en": "Between the Pages Combo"
+        },
+        "description": {
+          "es": "Latte o jugo de naranja + Tostado de pan integral con semillas, jamón cocido, queso y tomate.",
+          "pt": "Latte ou suco de laranja + Tostado de pão integral com sementes, presunto cozido, queijo e tomate.",
+          "en": "Latte or orange juice + Seeded whole-grain toastie with cooked ham, cheese and tomato."
+        },
+        "badgeText": {
+          "es": "Recomendado de la casa",
+          "pt": "Recomendado da casa",
+          "en": "House Favorite"
+        },
+        "promoPrice": 18000,
+        "itemId": "combo-entre-paginas",
+        "active": true,
+        "validUntil": "2026-12-31"
+      }
+    ],
+    "recentAlerts": [],
+    "items": [
+      {
+        "id": "cafe-espresso",
+        "categoryId": "cat-cafe",
+        "name": {
+          "es": "Café Espresso",
+          "pt": "Café Espresso",
+          "en": "Espresso"
+        },
+        "description": {
+          "es": "Extracción corta e intensa de café de especialidad, con crema avellanada.",
+          "pt": "Extração curta e intensa de café especial, com crema avelã.",
+          "en": "Short, rich specialty espresso shot topped with velvety crema."
+        },
+        "price": 5000,
+        "image": "/src/assets/images/toresco_specialty_coffee_1795704556188.jpg",
+        "diagramKey": "espresso",
+        "tags": [
+          "cafe",
+          "caliente",
+          "vegano",
+          "sem_gluten"
+        ],
+        "allergens": {
+          "es": "Sin alérgenos añadidos",
+          "pt": "Sem alérgenos adicionados",
+          "en": "No added allergens"
+        },
+        "variations": [],
+        "sortOrder": 1
+      },
+      {
+        "id": "cafe-americano",
+        "categoryId": "cat-cafe",
+        "name": {
+          "es": "Café Americano",
+          "pt": "Café Americano",
+          "en": "Americano"
+        },
+        "description": {
+          "es": "Espresso de especialidad alargado con agua caliente filtrada.",
+          "pt": "Espresso de especialidade suavizado com água quente filtrada.",
+          "en": "Specialty espresso diluted with hot filtered water."
+        },
+        "price": 5000,
+        "image": "/src/assets/images/toresco_specialty_coffee_1795704556188.jpg",
+        "diagramKey": "americano",
+        "tags": [
+          "cafe",
+          "caliente",
+          "vegano",
+          "sem_gluten"
+        ],
+        "allergens": {
+          "es": "Sin alérgenos añadidos",
+          "pt": "Sem alérgenos adicionados",
+          "en": "No added allergens"
+        },
+        "variations": [],
+        "sortOrder": 2
+      },
+      {
+        "id": "cafe-doble-espresso",
+        "categoryId": "cat-cafe",
+        "name": {
+          "es": "Doble Espresso / liviano",
+          "pt": "Espresso Duplo / suave",
+          "en": "Double Espresso / Light"
+        },
+        "description": {
+          "es": "Doble carga de espresso de especialidad, disponible en versión intensa o liviana.",
+          "pt": "Dose dupla de espresso especial, disponível intenso ou suave.",
+          "en": "Double shot of specialty espresso, served bold or light."
+        },
+        "price": 6000,
+        "image": "/src/assets/images/toresco_specialty_coffee_1795704556188.jpg",
+        "diagramKey": "doble-espresso",
+        "tags": [
+          "cafe",
+          "caliente",
+          "vegano",
+          "sem_gluten"
+        ],
+        "allergens": {
+          "es": "Sin alérgenos añadidos",
+          "pt": "Sem alérgenos adicionados",
+          "en": "No added allergens"
+        },
+        "variations": [
+          {
+            "id": "var-doble",
+            "label": {
+              "es": "Doble Espresso",
+              "pt": "Espresso Duplo",
+              "en": "Double Espresso"
+            },
+            "priceDelta": 0
+          },
+          {
+            "id": "var-liviano",
+            "label": {
+              "es": "Doble Liviano",
+              "pt": "Duplo Suave",
+              "en": "Double Light"
+            },
+            "priceDelta": 0
+          }
+        ],
+        "sortOrder": 3
+      },
+      {
+        "id": "cafe-cortado-chico",
+        "categoryId": "cat-cafe",
+        "name": {
+          "es": "Cortado chico",
+          "pt": "Cortado pequeno",
+          "en": "Small Cortado"
+        },
+        "description": {
+          "es": "Espresso balanceado con un toque de leche vaporizada en pocillo.",
+          "pt": "Espresso equilibrado com um toque de leite vaporizado em xícara pequena.",
+          "en": "Specialty espresso balanced with a touch of steamed milk."
+        },
+        "price": 5500,
+        "image": "/src/assets/images/toresco_specialty_coffee_1795704556188.jpg",
+        "diagramKey": "cortado",
+        "tags": [
+          "cafe",
+          "caliente",
+          "vegetariano",
+          "sem_gluten"
+        ],
+        "allergens": {
+          "es": "Contiene lácteos",
+          "pt": "Contém lácteos",
+          "en": "Contains dairy"
+        },
+        "variations": [],
+        "sortOrder": 4
+      },
+      {
+        "id": "cafe-con-leche",
+        "categoryId": "cat-cafe",
+        "name": {
+          "es": "Café con Leche",
+          "pt": "Café com Leite",
+          "en": "Coffee with Milk"
+        },
+        "description": {
+          "es": "Clásico café de especialidad con leche vaporizada cremosa.",
+          "pt": "Clássico café de especialidade com leite vaporizado cremoso.",
+          "en": "Classic specialty coffee with smooth steamed milk."
+        },
+        "price": 6000,
+        "image": "/src/assets/images/toresco_specialty_coffee_1795704556188.jpg",
+        "diagramKey": "cafe-con-leche",
+        "tags": [
+          "cafe",
+          "caliente",
+          "vegetariano",
+          "sem_gluten"
+        ],
+        "allergens": {
+          "es": "Contiene lácteos",
+          "pt": "Contém lácteos",
+          "en": "Contains dairy"
+        },
+        "variations": [],
+        "sortOrder": 5
+      },
+      {
+        "id": "cafe-latte-grande",
+        "categoryId": "cat-cafe",
+        "name": {
+          "es": "Latte (taza grande)",
+          "pt": "Latte (xícara grande)",
+          "en": "Latte (Large Cup)"
+        },
+        "description": {
+          "es": "Espresso suave con abundante leche vaporizada y fina capa de microespuma.",
+          "pt": "Espresso suave com bastante leite vaporizado e microespuma sedosa.",
+          "en": "Smooth espresso topped with generous steamed milk and silky microfoam."
+        },
+        "price": 7000,
+        "image": "/src/assets/images/toresco_specialty_coffee_1795704556188.jpg",
+        "diagramKey": "latte",
+        "featured": true,
+        "tags": [
+          "cafe",
+          "caliente",
+          "vegetariano",
+          "sem_gluten"
+        ],
+        "allergens": {
+          "es": "Contiene lácteos",
+          "pt": "Contém lácteos",
+          "en": "Contains dairy"
+        },
+        "variations": [],
+        "sortOrder": 6
+      },
+      {
+        "id": "cafe-flat-white",
+        "categoryId": "cat-cafe",
+        "name": {
+          "es": "Flat White",
+          "pt": "Flat White",
+          "en": "Flat White"
+        },
+        "description": {
+          "es": "Doble ristretto con leche microtexturizada de textura sedosa y sabor intenso.",
+          "pt": "Duplo ristretto com leite microtexturizado sedoso e sabor marcante.",
+          "en": "Double ristretto with velvety micro-textured milk and bold coffee profile."
+        },
+        "price": 7000,
+        "image": "/src/assets/images/toresco_specialty_coffee_1795704556188.jpg",
+        "diagramKey": "flat-white",
+        "featured": true,
+        "tags": [
+          "cafe",
+          "caliente",
+          "vegetariano",
+          "sem_gluten"
+        ],
+        "allergens": {
+          "es": "Contiene lácteos",
+          "pt": "Contém lácteos",
+          "en": "Contains dairy"
+        },
+        "variations": [],
+        "sortOrder": 7
+      },
+      {
+        "id": "cafe-caramel-latte",
+        "categoryId": "cat-cafe",
+        "name": {
+          "es": "Caramel Latte",
+          "pt": "Caramel Latte",
+          "en": "Caramel Latte"
+        },
+        "description": {
+          "es": "Latte cremoso con salsa artesanal de caramelo y espuma de leche.",
+          "pt": "Latte cremoso com calda artesanal de caramelo e espuma de leite.",
+          "en": "Creamy latte layered with rich caramel sauce and milk foam."
+        },
+        "price": 7000,
+        "image": "/src/assets/images/toresco_specialty_coffee_1795704556188.jpg",
+        "diagramKey": "caramel-latte",
+        "tags": [
+          "cafe",
+          "caliente",
+          "doce",
+          "vegetariano",
+          "sem_gluten"
+        ],
+        "allergens": {
+          "es": "Contiene lácteos",
+          "pt": "Contém lácteos",
+          "en": "Contains dairy"
+        },
+        "variations": [],
+        "sortOrder": 8
+      },
+      {
+        "id": "cafe-marroc",
+        "categoryId": "cat-cafe",
+        "name": {
+          "es": "Café Marroc",
+          "pt": "Café Marroc",
+          "en": "Marroc Coffee"
+        },
+        "description": {
+          "es": "Espresso con bombón Marroc derretido, leche vaporizada y espuma cremosa.",
+          "pt": "Espresso com bombom Marroc derretido, leite vaporizado e espuma cremosa.",
+          "en": "Specialty espresso blended with melted Marroc praline, steamed milk and foam."
+        },
+        "price": 7000,
+        "image": "/src/assets/images/toresco_specialty_coffee_1795704556188.jpg",
+        "diagramKey": "cafe-marroc",
+        "featured": true,
+        "tags": [
+          "cafe",
+          "caliente",
+          "doce",
+          "vegetariano"
+        ],
+        "allergens": {
+          "es": "Contiene lácteos y maní/frutos secos",
+          "pt": "Contém lácteos e amendoim/oleaginosas",
+          "en": "Contains dairy and peanuts/nuts"
+        },
+        "variations": [],
+        "sortOrder": 9
+      },
+      {
+        "id": "cafe-pistacho-latte",
+        "categoryId": "cat-cafe",
+        "name": {
+          "es": "Pistacho Latte",
+          "pt": "Pistache Latte",
+          "en": "Pistachio Latte"
+        },
+        "description": {
+          "es": "Espresso de especialidad con pasta de pistacho, leche vaporizada, salsa de pistacho y frutos secos caramelizados.",
+          "pt": "Espresso especial com creme de pistache, leite vaporizado, calda de pistache e castanhas caramelizadas.",
+          "en": "Specialty espresso with pistachio cream, steamed milk, pistachio drizzle and caramelized nuts."
+        },
+        "price": 8000,
+        "image": "/src/assets/images/toresco_specialty_coffee_1795704556188.jpg",
+        "diagramKey": "pistacho-latte",
+        "featured": true,
+        "tags": [
+          "cafe",
+          "caliente",
+          "doce",
+          "vegetariano",
+          "sem_gluten"
+        ],
+        "allergens": {
+          "es": "Contiene lácteos y frutos secos",
+          "pt": "Contém lácteos e oleaginosas",
+          "en": "Contains dairy and tree nuts"
+        },
+        "variations": [],
+        "sortOrder": 10
+      },
+      {
+        "id": "cafe-coco-cappuccino",
+        "categoryId": "cat-cafe",
+        "name": {
+          "es": "Coco Cappuccino",
+          "pt": "Coco Cappuccino",
+          "en": "Coconut Cappuccino"
+        },
+        "description": {
+          "es": "Espresso con base de coco, chocolate, leche vaporizada y espuma de leche.",
+          "pt": "Espresso com base de coco, chocolate, leite vaporizado e espuma de leite.",
+          "en": "Espresso layered with coconut, chocolate, steamed milk and creamy foam."
+        },
+        "price": 7000,
+        "image": "/src/assets/images/toresco_specialty_coffee_1795704556188.jpg",
+        "diagramKey": "coco-cappuccino",
+        "tags": [
+          "cafe",
+          "caliente",
+          "doce",
+          "vegetariano",
+          "sem_gluten"
+        ],
+        "allergens": {
+          "es": "Contiene lácteos",
+          "pt": "Contém lácteos",
+          "en": "Contains dairy"
+        },
+        "variations": [],
+        "sortOrder": 11
+      },
+      {
+        "id": "cafe-cappuccino",
+        "categoryId": "cat-cafe",
+        "name": {
+          "es": "Cappuccino",
+          "pt": "Cappuccino",
+          "en": "Cappuccino"
+        },
+        "description": {
+          "es": "Espresso con chocolate, leche vaporizada y generosa espuma de leche.",
+          "pt": "Espresso com chocolate, leite vaporizado e generosa espuma de leite.",
+          "en": "Espresso with chocolate, steamed milk and thick velvety foam."
+        },
+        "price": 6000,
+        "image": "/src/assets/images/toresco_specialty_coffee_1795704556188.jpg",
+        "diagramKey": "cappuccino",
+        "tags": [
+          "cafe",
+          "caliente",
+          "vegetariano",
+          "sem_gluten"
+        ],
+        "allergens": {
+          "es": "Contiene lácteos",
+          "pt": "Contém lácteos",
+          "en": "Contains dairy"
+        },
+        "variations": [],
+        "sortOrder": 12
+      },
+      {
+        "id": "cafe-matcha-latte",
+        "categoryId": "cat-cafe",
+        "name": {
+          "es": "Matcha Latte",
+          "pt": "Matcha Latte",
+          "en": "Matcha Latte"
+        },
+        "description": {
+          "es": "Té verde matcha ceremonial batido con leche vaporizada y microespuma.",
+          "pt": "Chá verde matcha cremoso batido com leite vaporizado e microespuma.",
+          "en": "Whisked ceremonial matcha green tea with steamed milk and foam."
+        },
+        "price": 6000,
+        "image": "/src/assets/images/toresco_specialty_coffee_1795704556188.jpg",
+        "diagramKey": "matcha-latte",
+        "tags": [
+          "caliente",
+          "infusao",
+          "vegetariano",
+          "sem_gluten"
+        ],
+        "allergens": {
+          "es": "Contiene lácteos",
+          "pt": "Contém lácteos",
+          "en": "Contains dairy"
+        },
+        "variations": [],
+        "sortOrder": 13
+      },
+      {
+        "id": "cafe-chocolatada",
+        "categoryId": "cat-cafe",
+        "name": {
+          "es": "Chocolatada",
+          "pt": "Chocolatada Quente",
+          "en": "Hot Chocolate Milk"
+        },
+        "description": {
+          "es": "Leche caliente con cacao y crema de espuma suave.",
+          "pt": "Leite quente com cacau e espuma cremosa.",
+          "en": "Warm milk blended with rich cocoa and light milk foam."
+        },
+        "price": 6000,
+        "image": "/src/assets/images/toresco_specialty_coffee_1795704556188.jpg",
+        "diagramKey": "chocolatada",
+        "tags": [
+          "caliente",
+          "doce",
+          "vegetariano",
+          "sem_gluten"
+        ],
+        "allergens": {
+          "es": "Contiene lácteos",
+          "pt": "Contém lácteos",
+          "en": "Contains dairy"
+        },
+        "variations": [],
+        "sortOrder": 14
+      },
+      {
+        "id": "cafe-submarino",
+        "categoryId": "cat-cafe",
+        "name": {
+          "es": "Submarino",
+          "pt": "Submarino",
+          "en": "Submarino (Hot Chocolate Bar)"
+        },
+        "description": {
+          "es": "Vaso de leche bien caliente acompañado de barra de chocolate para derretir.",
+          "pt": "Copo de leite bem quente acompanhado de barra de chocolate para derreter.",
+          "en": "Steaming glass of hot milk served with a solid dark chocolate bar to melt in."
+        },
+        "price": 7000,
+        "image": "/src/assets/images/toresco_specialty_coffee_1795704556188.jpg",
+        "diagramKey": "submarino",
+        "tags": [
+          "caliente",
+          "doce",
+          "vegetariano",
+          "sem_gluten"
+        ],
+        "allergens": {
+          "es": "Contiene lácteos y soja",
+          "pt": "Contém lácteos e soja",
+          "en": "Contains dairy and soy"
+        },
+        "variations": [],
+        "sortOrder": 15
+      },
+      {
+        "id": "cafe-extra-shot",
+        "categoryId": "cat-cafe",
+        "name": {
+          "es": "Extra shot de espresso",
+          "pt": "Shot extra de espresso",
+          "en": "Extra Espresso Shot"
+        },
+        "description": {
+          "es": "Adicional de un shot de espresso de especialidad para potenciar tu bebida.",
+          "pt": "Adicional de um shot de espresso especial para intensificar sua bebida.",
+          "en": "Additional shot of specialty espresso to boost any drink."
+        },
+        "price": 2000,
+        "image": "/src/assets/images/toresco_specialty_coffee_1795704556188.jpg",
+        "tags": [
+          "cafe",
+          "caliente",
+          "vegano",
+          "sem_gluten"
+        ],
+        "allergens": {
+          "es": "Sin alérgenos añadidos",
+          "pt": "Sem alérgenos adicionados",
+          "en": "No added allergens"
+        },
+        "variations": [],
+        "sortOrder": 16
+      },
+      {
+        "id": "fria-americano",
+        "categoryId": "cat-frias",
+        "name": {
+          "es": "Café Americano (Frío)",
+          "pt": "Café Americano Gelado",
+          "en": "Iced Americano"
+        },
+        "description": {
+          "es": "Espresso de especialidad servido sobre hielo y agua fría filtrada.",
+          "pt": "Espresso de especialidade servido sobre gelo e água fria filtrada.",
+          "en": "Specialty espresso poured over ice and chilled filtered water."
+        },
+        "price": 6000,
+        "image": "/src/assets/images/toresco_iced_drinks_1795704557104.jpg",
+        "diagramKey": "americano",
+        "tags": [
+          "cafe",
+          "frio",
+          "vegano",
+          "sem_gluten"
+        ],
+        "allergens": {
+          "es": "Sin alérgenos añadidos",
+          "pt": "Sem alérgenos adicionados",
+          "en": "No added allergens"
+        },
+        "variations": [],
+        "sortOrder": 1
+      },
+      {
+        "id": "fria-latte",
+        "categoryId": "cat-frias",
+        "name": {
+          "es": "Latte (Frío)",
+          "pt": "Iced Latte",
+          "en": "Iced Latte"
+        },
+        "description": {
+          "es": "Espresso doble sobre hielo con leche fría cremosa.",
+          "pt": "Espresso sobre gelo com leite gelado cremoso.",
+          "en": "Specialty espresso served over ice and cold milk."
+        },
+        "price": 7000,
+        "image": "/src/assets/images/toresco_iced_drinks_1795704557104.jpg",
+        "diagramKey": "latte",
+        "tags": [
+          "cafe",
+          "frio",
+          "vegetariano",
+          "sem_gluten"
+        ],
+        "allergens": {
+          "es": "Contiene lácteos",
+          "pt": "Contém lácteos",
+          "en": "Contains dairy"
+        },
+        "variations": [],
+        "sortOrder": 2
+      },
+      {
+        "id": "fria-flat-white",
+        "categoryId": "cat-frias",
+        "name": {
+          "es": "Flat White (Frío)",
+          "pt": "Flat White Gelado",
+          "en": "Iced Flat White"
+        },
+        "description": {
+          "es": "Versión helada del Flat White: intenso en café con leche fría sedosa.",
+          "pt": "Versão gelada do Flat White: intenso no café com leite gelado sedoso.",
+          "en": "Chilled version of our Flat White: bold espresso with silky cold milk."
+        },
+        "price": 7000,
+        "image": "/src/assets/images/toresco_iced_drinks_1795704557104.jpg",
+        "diagramKey": "flat-white",
+        "tags": [
+          "cafe",
+          "frio",
+          "vegetariano",
+          "sem_gluten"
+        ],
+        "allergens": {
+          "es": "Contiene lácteos",
+          "pt": "Contém lácteos",
+          "en": "Contains dairy"
+        },
+        "variations": [],
+        "sortOrder": 3
+      },
+      {
+        "id": "fria-caramel-latte",
+        "categoryId": "cat-frias",
+        "name": {
+          "es": "Caramel Latte (Frío)",
+          "pt": "Caramel Latte Gelado",
+          "en": "Iced Caramel Latte"
+        },
+        "description": {
+          "es": "Espresso sobre hielo, leche fría, caramelo y suave espuma de leche.",
+          "pt": "Espresso sobre gelo, leite gelado, caramelo e espuma suave.",
+          "en": "Iced espresso with cold milk, caramel syrup and light foam."
+        },
+        "price": 7000,
+        "image": "/src/assets/images/toresco_iced_drinks_1795704557104.jpg",
+        "diagramKey": "caramel-latte",
+        "tags": [
+          "cafe",
+          "frio",
+          "doce",
+          "vegetariano",
+          "sem_gluten"
+        ],
+        "allergens": {
+          "es": "Contiene lácteos",
+          "pt": "Contém lácteos",
+          "en": "Contains dairy"
+        },
+        "variations": [],
+        "sortOrder": 4
+      },
+      {
+        "id": "fria-matcha-caramel",
+        "categoryId": "cat-frias",
+        "name": {
+          "es": "Matcha Caramel Latte",
+          "pt": "Matcha Caramel Latte Gelado",
+          "en": "Iced Matcha Caramel Latte"
+        },
+        "description": {
+          "es": "Matcha japonés batido sobre hielo, leche fría, caramelo y espuma cremosa.",
+          "pt": "Matcha batido sobre gelo, leite gelado, caramelo e espuma cremosa.",
+          "en": "Whisked matcha over ice with cold milk, caramel drizzle and foam."
+        },
+        "price": 7000,
+        "image": "/src/assets/images/toresco_iced_drinks_1795704557104.jpg",
+        "diagramKey": "matcha-caramel-latte",
+        "featured": true,
+        "tags": [
+          "frio",
+          "infusao",
+          "doce",
+          "vegetariano",
+          "sem_gluten"
+        ],
+        "allergens": {
+          "es": "Contiene lácteos",
+          "pt": "Contém lácteos",
+          "en": "Contains dairy"
+        },
+        "variations": [],
+        "sortOrder": 5
+      },
+      {
+        "id": "fria-pistachoso",
+        "categoryId": "cat-frias",
+        "name": {
+          "es": "Pistachoso",
+          "pt": "Pistachoso (Gelado)",
+          "en": "Pistachoso (Iced Pistachio)"
+        },
+        "description": {
+          "es": "Espresso frío en capas con salsa de pistacho, leche fría y frutos secos caramelizados.",
+          "pt": "Espresso gelado em camadas com calda de pistache, leite gelado e castanhas caramelizadas.",
+          "en": "Layered iced espresso with pistachio sauce, cold milk and caramelized nuts."
+        },
+        "price": 8000,
+        "image": "/src/assets/images/toresco_iced_drinks_1795704557104.jpg",
+        "diagramKey": "pistachoso",
+        "featured": true,
+        "tags": [
+          "cafe",
+          "frio",
+          "doce",
+          "vegetariano",
+          "sem_gluten"
+        ],
+        "allergens": {
+          "es": "Contiene lácteos y frutos secos",
+          "pt": "Contém lácteos e oleaginosas",
+          "en": "Contains dairy and tree nuts"
+        },
+        "variations": [],
+        "sortOrder": 6
+      },
+      {
+        "id": "fria-cococcino",
+        "categoryId": "cat-frias",
+        "name": {
+          "es": "Cococcino",
+          "pt": "Cococcino Gelado",
+          "en": "Iced Cococcino"
+        },
+        "description": {
+          "es": "Capas frías de espresso, coco, chocolate, leche y espuma cremosa.",
+          "pt": "Camadas geladas de espresso, coco, chocolate, leite e espuma cremosa.",
+          "en": "Chilled layers of espresso, coconut, chocolate, milk and foam."
+        },
+        "price": 7000,
+        "image": "/src/assets/images/toresco_iced_drinks_1795704557104.jpg",
+        "diagramKey": "cococcino",
+        "tags": [
+          "cafe",
+          "frio",
+          "doce",
+          "vegetariano",
+          "sem_gluten"
+        ],
+        "allergens": {
+          "es": "Contiene lácteos",
+          "pt": "Contém lácteos",
+          "en": "Contains dairy"
+        },
+        "variations": [],
+        "sortOrder": 7
+      },
+      {
+        "id": "fria-espresso-tonic",
+        "categoryId": "cat-frias",
+        "name": {
+          "es": "Espresso Tonic",
+          "pt": "Espresso Tônica",
+          "en": "Espresso Tonic"
+        },
+        "description": {
+          "es": "Refrescante combinación de agua tónica bien fría, rodajas de cítricos y espresso doble.",
+          "pt": "Combinação refrescante de água tônica bem gelada, rodelas cítricas e espresso.",
+          "en": "Refreshing chilled tonic water layered with specialty espresso and citrus slices."
+        },
+        "price": 7000,
+        "image": "/src/assets/images/toresco_iced_drinks_1795704557104.jpg",
+        "diagramKey": "espresso-tonic",
+        "featured": true,
+        "tags": [
+          "cafe",
+          "frio",
+          "vegano",
+          "sem_gluten"
+        ],
+        "allergens": {
+          "es": "Sin alérgenos añadidos",
+          "pt": "Sem alérgenos adicionados",
+          "en": "No added allergens"
+        },
+        "variations": [],
+        "sortOrder": 8
+      },
+      {
+        "id": "fria-chocolatada",
+        "categoryId": "cat-frias",
+        "name": {
+          "es": "Chocolatada (Fría)",
+          "pt": "Chocolatada Gelada",
+          "en": "Iced Chocolate Milk"
+        },
+        "description": {
+          "es": "Cacao frío cremoso con hielo y leche fresca.",
+          "pt": "Cacau gelado cremoso com gelo e leite fresco.",
+          "en": "Chilled cocoa milk served over ice."
+        },
+        "price": 7000,
+        "image": "/src/assets/images/toresco_iced_drinks_1795704557104.jpg",
+        "diagramKey": "chocolatada",
+        "tags": [
+          "frio",
+          "doce",
+          "vegetariano",
+          "sem_gluten"
+        ],
+        "allergens": {
+          "es": "Contiene lácteos",
+          "pt": "Contém lácteos",
+          "en": "Contains dairy"
+        },
+        "variations": [],
+        "sortOrder": 9
+      },
+      {
+        "id": "fria-frappuccino",
+        "categoryId": "cat-frias",
+        "name": {
+          "es": "Frappuccino",
+          "pt": "Frappuccino",
+          "en": "Frappuccino"
+        },
+        "description": {
+          "es": "Bebida helada licuada con espresso, leche, chocolate y corona de espuma.",
+          "pt": "Bebida gelada batida com espresso, leite, chocolate e cobertura de espuma.",
+          "en": "Blended iced coffee with milk, chocolate and creamy foam top."
+        },
+        "price": 7000,
+        "image": "/src/assets/images/toresco_iced_drinks_1795704557104.jpg",
+        "diagramKey": "frappuccino",
+        "tags": [
+          "cafe",
+          "frio",
+          "doce",
+          "vegetariano",
+          "sem_gluten"
+        ],
+        "allergens": {
+          "es": "Contiene lácteos",
+          "pt": "Contém lácteos",
+          "en": "Contains dairy"
+        },
+        "variations": [],
+        "sortOrder": 10
+      },
+      {
+        "id": "fria-yogur-granola",
+        "categoryId": "cat-frias",
+        "name": {
+          "es": "Yogur con frutas y granola",
+          "pt": "Iogurte com frutas e granola",
+          "en": "Yogurt with Fruit & Granola"
+        },
+        "description": {
+          "es": "Bowl fresco de yogur cremoso con frutas de estación y granola crocante.",
+          "pt": "Bowl fresco de iogurte cremoso com frutas da estação e granola crocante.",
+          "en": "Fresh creamy yogurt bowl topped with seasonal fruit and crunchy granola."
+        },
+        "price": 9000,
+        "image": "/src/assets/images/toresco_pastries_cakes_1795704557820.jpg",
+        "tags": [
+          "frio",
+          "doce",
+          "vegetariano"
+        ],
+        "allergens": {
+          "es": "Contiene lácteos y avena/gluten",
+          "pt": "Contém lácteos e aveia/glúten",
+          "en": "Contains dairy and oats/gluten"
+        },
+        "variations": [],
+        "sortOrder": 11
+      },
+      {
+        "id": "fria-jugo-naranja",
+        "categoryId": "cat-frias",
+        "name": {
+          "es": "Jugo de Naranja",
+          "pt": "Suco de Laranja",
+          "en": "Fresh Orange Juice"
+        },
+        "description": {
+          "es": "Jugo de naranja natural recién exprimido, bien frío.",
+          "pt": "Suco de laranja natural espremido na hora, bem gelado.",
+          "en": "Freshly squeezed chilled natural orange juice."
+        },
+        "price": 6000,
+        "image": "/src/assets/images/toresco_iced_drinks_1795704557104.jpg",
+        "diagramKey": "jugo-naranja",
+        "tags": [
+          "frio",
+          "vegano",
+          "sem_gluten"
+        ],
+        "allergens": {
+          "es": "Sin alérgenos añadidos",
+          "pt": "Sem alérgenos adicionados",
+          "en": "No added allergens"
+        },
+        "variations": [],
+        "sortOrder": 12
+      },
+      {
+        "id": "fria-limonada",
+        "categoryId": "cat-frias",
+        "name": {
+          "es": "Limonada",
+          "pt": "Limonada",
+          "en": "Fresh Lemonade"
+        },
+        "description": {
+          "es": "Limonada fresca preparada al momento con hielo.",
+          "pt": "Limonada fresca preparada na hora com gelo.",
+          "en": "Refreshing house-made lemonade served over ice."
+        },
+        "price": 6000,
+        "image": "/src/assets/images/toresco_iced_drinks_1795704557104.jpg",
+        "tags": [
+          "frio",
+          "vegano",
+          "sem_gluten"
+        ],
+        "allergens": {
+          "es": "Sin alérgenos añadidos",
+          "pt": "Sem alérgenos adicionados",
+          "en": "No added allergens"
+        },
+        "variations": [],
+        "sortOrder": 13
+      },
+      {
+        "id": "fria-limonada-frutos-rojos",
+        "categoryId": "cat-frias",
+        "name": {
+          "es": "Limonada con frutos rojos",
+          "pt": "Limonada com frutas vermelhas",
+          "en": "Berry Lemonade"
+        },
+        "description": {
+          "es": "Nuestra limonada clásica combinada con frutos rojos naturales.",
+          "pt": "Nossa limonada clássica combinada com frutas vermelhas naturais.",
+          "en": "Classic house lemonade infused with natural red berries."
+        },
+        "price": 7000,
+        "image": "/src/assets/images/toresco_iced_drinks_1795704557104.jpg",
+        "tags": [
+          "frio",
+          "vegano",
+          "sem_gluten"
+        ],
+        "allergens": {
+          "es": "Sin alérgenos añadidos",
+          "pt": "Sem alérgenos adicionados",
+          "en": "No added allergens"
+        },
+        "variations": [],
+        "sortOrder": 14
+      },
+      {
+        "id": "fria-licuado-agua",
+        "categoryId": "cat-frias",
+        "name": {
+          "es": "Licuado al agua (durazno, ananá, frutos rojos)",
+          "pt": "Vitamina na água (pêssego, abacaxi, frutas vermelhas)",
+          "en": "Water Fruit Smoothie (Peach, Pineapple, Berries)"
+        },
+        "description": {
+          "es": "Licuado natural de fruta al agua bien frío. Elegí tu sabor favorito.",
+          "pt": "Vitamina natural de fruta batida na água bem gelada. Escolha seu sabor.",
+          "en": "Chilled natural fruit smoothie blended with water. Pick your flavor."
+        },
+        "price": 7000,
+        "image": "/src/assets/images/toresco_iced_drinks_1795704557104.jpg",
+        "diagramKey": "licuado-agua",
+        "tags": [
+          "frio",
+          "vegano",
+          "sem_gluten"
+        ],
+        "allergens": {
+          "es": "Sin alérgenos añadidos",
+          "pt": "Sem alérgenos adicionados",
+          "en": "No added allergens"
+        },
+        "variations": [
+          {
+            "id": "var-durazno",
+            "label": {
+              "es": "Durazno",
+              "pt": "Pêssego",
+              "en": "Peach"
+            },
+            "priceDelta": 0
+          },
+          {
+            "id": "var-anana",
+            "label": {
+              "es": "Ananá",
+              "pt": "Abacaxi",
+              "en": "Pineapple"
+            },
+            "priceDelta": 0
+          },
+          {
+            "id": "var-frutos-rojos",
+            "label": {
+              "es": "Frutos rojos",
+              "pt": "Frutas vermelhas",
+              "en": "Red berries"
+            },
+            "priceDelta": 0
+          }
+        ],
+        "sortOrder": 15
+      },
+      {
+        "id": "fria-licuado-leche",
+        "categoryId": "cat-frias",
+        "name": {
+          "es": "Licuado con leche",
+          "pt": "Vitamina com leite",
+          "en": "Milk Fruit Smoothie"
+        },
+        "description": {
+          "es": "Licuado cremoso de frutas preparado con leche fría.",
+          "pt": "Vitamina cremosa de frutas preparada com leite gelado.",
+          "en": "Creamy fruit smoothie blended with chilled milk."
+        },
+        "price": 7000,
+        "image": "/src/assets/images/toresco_iced_drinks_1795704557104.jpg",
+        "diagramKey": "licuado-leche",
+        "tags": [
+          "frio",
+          "vegetariano",
+          "sem_gluten"
+        ],
+        "allergens": {
+          "es": "Contiene lácteos",
+          "pt": "Contém lácteos",
+          "en": "Contains dairy"
+        },
+        "variations": [
+          {
+            "id": "var-durazno",
+            "label": {
+              "es": "Durazno",
+              "pt": "Pêssego",
+              "en": "Peach"
+            },
+            "priceDelta": 0
+          },
+          {
+            "id": "var-anana",
+            "label": {
+              "es": "Ananá",
+              "pt": "Abacaxi",
+              "en": "Pineapple"
+            },
+            "priceDelta": 0
+          },
+          {
+            "id": "var-frutos-rojos",
+            "label": {
+              "es": "Frutos rojos",
+              "pt": "Frutas vermelhas",
+              "en": "Red berries"
+            },
+            "priceDelta": 0
+          }
+        ],
+        "sortOrder": 16
+      },
+      {
+        "id": "fria-agua",
+        "categoryId": "cat-frias",
+        "name": {
+          "es": "Agua c/sin gas",
+          "pt": "Água com/sem gás",
+          "en": "Still / Sparkling Water"
+        },
+        "description": {
+          "es": "Botella de agua mineral fría, con o sin gas.",
+          "pt": "Garrafa de água mineral gelada, com ou sem gás.",
+          "en": "Chilled mineral water bottle, still or sparkling."
+        },
+        "price": 4000,
+        "image": "/src/assets/images/toresco_iced_drinks_1795704557104.jpg",
+        "tags": [
+          "frio",
+          "vegano",
+          "sem_gluten"
+        ],
+        "allergens": {
+          "es": "Sin alérgenos",
+          "pt": "Sem alérgenos",
+          "en": "Allergen-free"
+        },
+        "variations": [
+          {
+            "id": "var-sin-gas",
+            "label": {
+              "es": "Sin gas",
+              "pt": "Sem gás",
+              "en": "Still"
+            },
+            "priceDelta": 0
+          },
+          {
+            "id": "var-con-gas",
+            "label": {
+              "es": "Con gas",
+              "pt": "Com gás",
+              "en": "Sparkling"
+            },
+            "priceDelta": 0
+          }
+        ],
+        "sortOrder": 17
+      },
+      {
+        "id": "fria-gaseosa",
+        "categoryId": "cat-frias",
+        "name": {
+          "es": "Gaseosa",
+          "pt": "Refrigerante",
+          "en": "Soda / Soft Drink"
+        },
+        "description": {
+          "es": "Bebida gaseosa bien fría (consultar sabores disponibles).",
+          "pt": "Refrigerante bem gelado (consultar sabores disponíveis).",
+          "en": "Chilled soft drink (ask for available flavors)."
+        },
+        "price": 4500,
+        "image": "/src/assets/images/toresco_iced_drinks_1795704557104.jpg",
+        "tags": [
+          "frio",
+          "vegano",
+          "sem_gluten"
+        ],
+        "allergens": {
+          "es": "Sin alérgenos principales",
+          "pt": "Sem alérgenos principais",
+          "en": "No major allergens"
+        },
+        "variations": [],
+        "sortOrder": 18
+      },
+      {
+        "id": "inf-dona-irma",
+        "categoryId": "cat-infusiones",
+        "name": {
+          "es": "Té negro en hebras Doña Irma",
+          "pt": "Chá preto em folhas Doña Irma",
+          "en": "Doña Irma Loose-Leaf Black Tea"
+        },
+        "description": {
+          "es": "Té negro misionero en hebras de cosecha artesanal Doña Irma.",
+          "pt": "Chá preto em folhas de colheita artesanal misioneira Doña Irma.",
+          "en": "Artisanal loose-leaf black tea from Misiones by Doña Irma."
+        },
+        "price": 6000,
+        "image": "/src/assets/images/toresco_hero_cafecito_1795704558443.jpg",
+        "diagramKey": "infusion-hebras",
+        "tags": [
+          "infusao",
+          "caliente",
+          "vegano",
+          "sem_gluten"
+        ],
+        "allergens": {
+          "es": "Sin alérgenos",
+          "pt": "Sem alérgenos",
+          "en": "Allergen-free"
+        },
+        "variations": [],
+        "sortOrder": 1
+      },
+      {
+        "id": "inf-mate-cocido",
+        "categoryId": "cat-infusiones",
+        "name": {
+          "es": "Mate cocido",
+          "pt": "Mate cozido",
+          "en": "Mate Cocido"
+        },
+        "description": {
+          "es": "Infusión tradicional de yerba mate, reconfortante y aromática.",
+          "pt": "Infusão tradicional de erva-mate, reconfortante e aromática.",
+          "en": "Traditional brewed yerba mate infusion, warm and aromatic."
+        },
+        "price": 4000,
+        "image": "/src/assets/images/toresco_hero_cafecito_1795704558443.jpg",
+        "tags": [
+          "infusao",
+          "caliente",
+          "vegano",
+          "sem_gluten"
+        ],
+        "allergens": {
+          "es": "Sin alérgenos",
+          "pt": "Sem alérgenos",
+          "en": "Allergen-free"
+        },
+        "variations": [],
+        "sortOrder": 2
+      },
+      {
+        "id": "inf-extra-leche",
+        "categoryId": "cat-infusiones",
+        "name": {
+          "es": "Extra leche",
+          "pt": "Leite extra",
+          "en": "Extra Milk"
+        },
+        "description": {
+          "es": "Adicional de leche caliente o fría para acompañar tu infusión.",
+          "pt": "Adicional de leite quente ou frio para acompanhar sua infusão.",
+          "en": "Side of warm or cold milk to add to your tea or infusion."
+        },
+        "price": 1000,
+        "image": "/src/assets/images/toresco_specialty_coffee_1795704556188.jpg",
+        "tags": [
+          "infusao",
+          "vegetariano",
+          "sem_gluten"
+        ],
+        "allergens": {
+          "es": "Contiene lácteos",
+          "pt": "Contém lácteos",
+          "en": "Contains dairy"
+        },
+        "variations": [],
+        "sortOrder": 3
+      },
+      {
+        "id": "inf-hebras-especiales",
+        "categoryId": "cat-infusiones",
+        "name": {
+          "es": "Infusión en hebras",
+          "pt": "Infusão em folhas especiais",
+          "en": "Specialty Loose-Leaf Blend"
+        },
+        "description": {
+          "es": "Blends de autor en hebras (Spring Break, Navidad en Praga, Carrot Cake). Disponible caliente o frío.",
+          "pt": "Blends autorais em folhas (Spring Break, Navidad en Praga, Carrot Cake). Disponível quente ou gelado.",
+          "en": "Signature loose-leaf blends (Spring Break, Navidad en Praga, Carrot Cake). Served hot or iced."
+        },
+        "price": 7000,
+        "image": "/src/assets/images/toresco_iced_drinks_1795704557104.jpg",
+        "diagramKey": "infusion-hebras",
+        "tags": [
+          "infusao",
+          "caliente",
+          "frio",
+          "vegano",
+          "sem_gluten"
+        ],
+        "allergens": {
+          "es": "Sin alérgenos principales",
+          "pt": "Sem alérgenos principais",
+          "en": "No major allergens"
+        },
+        "variations": [
+          {
+            "id": "var-sb-hot",
+            "label": {
+              "es": "Spring Break · Caliente",
+              "pt": "Spring Break · Quente",
+              "en": "Spring Break · Hot"
+            },
+            "priceDelta": 0
+          },
+          {
+            "id": "var-sb-cold",
+            "label": {
+              "es": "Spring Break · Fría",
+              "pt": "Spring Break · Gelada",
+              "en": "Spring Break · Iced"
+            },
+            "priceDelta": 0
+          },
+          {
+            "id": "var-np-hot",
+            "label": {
+              "es": "Navidad en Praga · Caliente",
+              "pt": "Navidad en Praga · Quente",
+              "en": "Navidad en Praga · Hot"
+            },
+            "priceDelta": 0
+          },
+          {
+            "id": "var-np-cold",
+            "label": {
+              "es": "Navidad en Praga · Fría",
+              "pt": "Navidad en Praga · Gelada",
+              "en": "Navidad en Praga · Iced"
+            },
+            "priceDelta": 0
+          },
+          {
+            "id": "var-cc-hot",
+            "label": {
+              "es": "Carrot Cake · Caliente",
+              "pt": "Carrot Cake · Quente",
+              "en": "Carrot Cake · Hot"
+            },
+            "priceDelta": 0
+          },
+          {
+            "id": "var-cc-cold",
+            "label": {
+              "es": "Carrot Cake · Fría",
+              "pt": "Carrot Cake · Gelada",
+              "en": "Carrot Cake · Iced"
+            },
+            "priceDelta": 0
+          }
+        ],
+        "sortOrder": 4
+      },
+      {
+        "id": "past-porcion-torta",
+        "categoryId": "cat-pasteleria",
+        "name": {
+          "es": "Porción Torta",
+          "pt": "Fatia de Bolo / Torta",
+          "en": "Cake Slice"
+        },
+        "description": {
+          "es": "Generosa porción de torta artesanal del día (consultar variedades en mostrador).",
+          "pt": "Fatia generosa de torta artesanal do dia (consultar sabores no balcão).",
+          "en": "Generous slice of our daily artisan layer cake (ask for today’s flavors)."
+        },
+        "price": 12000,
+        "image": "/src/assets/images/toresco_pastries_cakes_1795704557820.jpg",
+        "featured": true,
+        "tags": [
+          "doce",
+          "vegetariano"
+        ],
+        "allergens": {
+          "es": "Contiene gluten, huevo y lácteos",
+          "pt": "Contém glúten, ovo e lácteos",
+          "en": "Contains gluten, egg and dairy"
+        },
+        "variations": [],
+        "sortOrder": 1
+      },
+      {
+        "id": "past-cheesecake",
+        "categoryId": "cat-pasteleria",
+        "name": {
+          "es": "Porción de cheesecake",
+          "pt": "Fatia de Cheesecake",
+          "en": "Cheesecake Slice"
+        },
+        "description": {
+          "es": "Cheesecake cremoso artesanal sobre base crocante de galleta.",
+          "pt": "Cheesecake cremoso artesanal sobre base crocante de biscoito.",
+          "en": "Creamy artisan cheesecake on a crisp biscuit crust."
+        },
+        "price": 12000,
+        "image": "/src/assets/images/toresco_pastries_cakes_1795704557820.jpg",
+        "featured": true,
+        "tags": [
+          "doce",
+          "vegetariano"
+        ],
+        "allergens": {
+          "es": "Contiene gluten, huevo y lácteos",
+          "pt": "Contém glúten, ovo e lácteos",
+          "en": "Contains gluten, egg and dairy"
+        },
+        "variations": [],
+        "sortOrder": 2
+      },
+      {
+        "id": "past-key-lime-pie",
+        "categoryId": "cat-pasteleria",
+        "name": {
+          "es": "Key Lime Pie",
+          "pt": "Key Lime Pie",
+          "en": "Key Lime Pie"
+        },
+        "description": {
+          "es": "Tarta fresca y cítrica de lima con crema suave sobre masa crocante.",
+          "pt": "Torta fresca e cítrica de limão-taiti com creme suave sobre massa crocante.",
+          "en": "Zesty key lime tart with silky filling on a crisp graham crust."
+        },
+        "price": 12000,
+        "image": "/src/assets/images/toresco_pastries_cakes_1795704557820.jpg",
+        "tags": [
+          "doce",
+          "vegetariano"
+        ],
+        "allergens": {
+          "es": "Contiene gluten, huevo y lácteos",
+          "pt": "Contém glúten, ovo e lácteos",
+          "en": "Contains gluten, egg and dairy"
+        },
+        "variations": [],
+        "sortOrder": 3
+      },
+      {
+        "id": "past-crumble",
+        "categoryId": "cat-pasteleria",
+        "name": {
+          "es": "Crumble de manzana o frutos rojos",
+          "pt": "Crumble de maçã ou frutas vermelhas",
+          "en": "Apple or Berry Crumble"
+        },
+        "description": {
+          "es": "Fruta horneada tibia cubierta con arenado crocante de manteca.",
+          "pt": "Fruta assada quentinha coberta com farofa crocante amanteigada.",
+          "en": "Warm baked fruit topped with golden buttery streusel."
+        },
+        "price": 9000,
+        "image": "/src/assets/images/toresco_pastries_cakes_1795704557820.jpg",
+        "tags": [
+          "doce",
+          "vegetariano"
+        ],
+        "allergens": {
+          "es": "Contiene gluten y lácteos",
+          "pt": "Contém glúten e lácteos",
+          "en": "Contains gluten and dairy"
+        },
+        "variations": [
+          {
+            "id": "var-manzana",
+            "label": {
+              "es": "Manzana",
+              "pt": "Maçã",
+              "en": "Apple"
+            },
+            "priceDelta": 0
+          },
+          {
+            "id": "var-frutos-rojos",
+            "label": {
+              "es": "Frutos rojos",
+              "pt": "Frutas vermelhas",
+              "en": "Red berries"
+            },
+            "priceDelta": 0
+          }
+        ],
+        "sortOrder": 4
+      },
+      {
+        "id": "past-cuadrado-limon",
+        "categoryId": "cat-pasteleria",
+        "name": {
+          "es": "Cuadrado de limón glaseado",
+          "pt": "Quadrado de limão glacê",
+          "en": "Glazed Lemon Square"
+        },
+        "description": {
+          "es": "Cuadrado húmedo de limón con glaseado cítrico crocante.",
+          "pt": "Quadradinho úmido de limão com cobertura glacê cítrica.",
+          "en": "Moist lemon bar finished with a bright citrus sugar glaze."
+        },
+        "price": 8000,
+        "image": "/src/assets/images/toresco_pastries_cakes_1795704557820.jpg",
+        "tags": [
+          "doce",
+          "vegetariano"
+        ],
+        "allergens": {
+          "es": "Contiene gluten, huevo y lácteos",
+          "pt": "Contém glúten, ovo e lácteos",
+          "en": "Contains gluten, egg and dairy"
+        },
+        "variations": [],
+        "sortOrder": 5
+      },
+      {
+        "id": "past-tostadas-integrales",
+        "categoryId": "cat-pasteleria",
+        "name": {
+          "es": "Tostadas (2) de pan integral c/ semillas, mermelada y queso crema",
+          "pt": "Torradas (2) de pão integral com sementes, geleia e cream cheese",
+          "en": "Seeded Whole-Grain Toasts (2) w/ Jam & Cream Cheese"
+        },
+        "description": {
+          "es": "Dos tostadas tibias de pan integral con semillas acompañadas de mermelada artesanal y queso crema.",
+          "pt": "Duas fatias tostadas de pão integral com sementes acompanhadas de geleia artesanal e cream cheese.",
+          "en": "Two warm seeded whole-grain toasts served with house jam and cream cheese."
+        },
+        "price": 8000,
+        "image": "/src/assets/images/toresco_savory_mbeyu_1795704557969.jpg",
+        "tags": [
+          "doce",
+          "vegetariano"
+        ],
+        "allergens": {
+          "es": "Contiene gluten, semillas y lácteos",
+          "pt": "Contém glúten, sementes e lácteos",
+          "en": "Contains gluten, seeds and dairy"
+        },
+        "variations": [],
+        "sortOrder": 6
+      },
+      {
+        "id": "past-alfajor-chocolate",
+        "categoryId": "cat-pasteleria",
+        "name": {
+          "es": "Alfajor de chocolate con dulce de leche",
+          "pt": "Alfajor de chocolate com doce de leite",
+          "en": "Chocolate & Dulce de Leche Alfajor"
+        },
+        "description": {
+          "es": "Tapas suaves de cacao rellenas con abundante dulce de leche y bañadas en chocolate.",
+          "pt": "Massa macia de cacau recheada com muito doce de leite e coberta com chocolate.",
+          "en": "Soft cocoa cookies filled generously with dulce de leche and dipped in dark chocolate."
+        },
+        "price": 7000,
+        "image": "/src/assets/images/toresco_pastries_cakes_1795704557820.jpg",
+        "tags": [
+          "doce",
+          "vegetariano"
+        ],
+        "allergens": {
+          "es": "Contiene gluten, huevo y lácteos",
+          "pt": "Contém glúten, ovo e lácteos",
+          "en": "Contains gluten, egg and dairy"
+        },
+        "variations": [],
+        "sortOrder": 7
+      },
+      {
+        "id": "past-cookie-avena",
+        "categoryId": "cat-pasteleria",
+        "name": {
+          "es": "Cookie de avena, miel y semillas",
+          "pt": "Cookie de aveia, mel e sementes",
+          "en": "Oat, Honey & Seed Cookie"
+        },
+        "description": {
+          "es": "Galleta artesanal nutritiva con avena arrollada, miel pura y mix de semillas.",
+          "pt": "Cookie artesanal nutritivo com aveia, mel puro e mix de sementes.",
+          "en": "Wholesome artisan cookie baked with rolled oats, pure honey and seeds."
+        },
+        "price": 5000,
+        "image": "/src/assets/images/toresco_pastries_cakes_1795704557820.jpg",
+        "tags": [
+          "doce",
+          "vegetariano"
+        ],
+        "allergens": {
+          "es": "Contiene avena/gluten, semillas y lácteos",
+          "pt": "Contém aveia/glúten, sementes e lácteos",
+          "en": "Contains oats/gluten, seeds and dairy"
+        },
+        "variations": [],
+        "sortOrder": 8
+      },
+      {
+        "id": "past-cookie-americana",
+        "categoryId": "cat-pasteleria",
+        "name": {
+          "es": "Cookie Americana",
+          "pt": "Cookie Americana",
+          "en": "American Chocolate Chip Cookie"
+        },
+        "description": {
+          "es": "Cookie estilo americano, bordes dorados y centro tierno con chips de chocolate.",
+          "pt": "Cookie estilo americano com bordas douradas, centro macio e gotas de chocolate.",
+          "en": "Classic American-style cookie with golden edges, soft center and chocolate chunks."
+        },
+        "price": 7000,
+        "image": "/src/assets/images/toresco_pastries_cakes_1795704557820.jpg",
+        "tags": [
+          "doce",
+          "vegetariano"
+        ],
+        "allergens": {
+          "es": "Contiene gluten, huevo y lácteos",
+          "pt": "Contém glúten, ovo e lácteos",
+          "en": "Contains gluten, egg and dairy"
+        },
+        "variations": [],
+        "sortOrder": 9
+      },
+      {
+        "id": "past-alfajor-maicena",
+        "categoryId": "cat-pasteleria",
+        "name": {
+          "es": "Alfajor de Maicena",
+          "pt": "Alfajor de Maizena",
+          "en": "Maicena Cornstarch Alfajor"
+        },
+        "description": {
+          "es": "Clásico alfajor tierno de almidón de maíz relleno de dulce de leche y coco rallado.",
+          "pt": "Clássico alfajor macio de amido de milho recheado com doce de leite e coco ralado.",
+          "en": "Melt-in-your-mouth cornstarch cookies filled with dulce de leche and rolled in coconut."
+        },
+        "price": 3000,
+        "image": "/src/assets/images/toresco_pastries_cakes_1795704557820.jpg",
+        "tags": [
+          "doce",
+          "vegetariano"
+        ],
+        "allergens": {
+          "es": "Contiene gluten, huevo y lácteos",
+          "pt": "Contém glúten, ovo e lácteos",
+          "en": "Contains gluten, egg and dairy"
+        },
+        "variations": [],
+        "sortOrder": 10
+      },
+      {
+        "id": "past-medialunas",
+        "categoryId": "cat-pasteleria",
+        "name": {
+          "es": "Medialunas",
+          "pt": "Croissants de manteiga",
+          "en": "Butter Croissants"
+        },
+        "description": {
+          "es": "Clásicas medialunas hojaldradas de manteca, doradas y suaves.",
+          "pt": "Clássicos croissants folhados de manteiga, dourados e macios.",
+          "en": "Traditional flaky butter croissants, lightly glazed and golden."
+        },
+        "price": 2000,
+        "image": "/src/assets/images/toresco_pastries_cakes_1795704557820.jpg",
+        "tags": [
+          "doce",
+          "vegetariano"
+        ],
+        "allergens": {
+          "es": "Contiene gluten, huevo y lácteos",
+          "pt": "Contém glúten, ovo e lácteos",
+          "en": "Contains gluten, egg and dairy"
+        },
+        "variations": [],
+        "sortOrder": 11
+      },
+      {
+        "id": "past-budin-banana",
+        "categoryId": "cat-pasteleria",
+        "name": {
+          "es": "Budín integral de banana y nueces",
+          "pt": "Bolo integral de banana e nozes",
+          "en": "Whole-Grain Banana & Walnut Loaf"
+        },
+        "description": {
+          "es": "Porción húmeda de budín integral casero de banana madura con nueces tostadas.",
+          "pt": "Fatia úmida de bolo integral caseiro de banana madura com nozes tostadas.",
+          "en": "Moist slice of homemade whole-grain banana bread studded with toasted walnuts."
+        },
+        "price": 6000,
+        "image": "/src/assets/images/toresco_pastries_cakes_1795704557820.jpg",
+        "tags": [
+          "doce",
+          "vegetariano"
+        ],
+        "allergens": {
+          "es": "Contiene gluten, frutos secos y huevo",
+          "pt": "Contém glúten, nozes e ovo",
+          "en": "Contains gluten, walnuts and egg"
+        },
+        "variations": [],
+        "sortOrder": 12
+      },
+      {
+        "id": "sal-tostado-jq-4",
+        "categoryId": "cat-saladas",
+        "name": {
+          "es": "Tostado de jamón y queso (4)",
+          "pt": "Misto quente de presunto e queijo (4 un.)",
+          "en": "Ham & Cheese Toastie (4 pieces)"
+        },
+        "description": {
+          "es": "Clásico tostado caliente en cuatro triángulos con jamón cocido y queso fundido.",
+          "pt": "Clássico misto quente em quatro triângulos com presunto cozido e queijo derretido.",
+          "en": "Classic hot pressed ham and melted cheese sandwich, cut into 4 quarters."
+        },
+        "price": 13000,
+        "image": "/src/assets/images/toresco_savory_mbeyu_1795704557969.jpg",
+        "tags": [
+          "salgado"
+        ],
+        "allergens": {
+          "es": "Contiene gluten y lácteos",
+          "pt": "Contém glúten e lácteos",
+          "en": "Contains gluten and dairy"
+        },
+        "variations": [],
+        "sortOrder": 1
+      },
+      {
+        "id": "sal-tostado-integral",
+        "categoryId": "cat-saladas",
+        "name": {
+          "es": "Tostado de pan integral con semillas, jamón cocido, queso y tomate",
+          "pt": "Misto de pão integral com sementes, presunto cozido, queijo e tomate",
+          "en": "Seeded Whole-Grain Ham, Cheese & Tomato Toastie"
+        },
+        "description": {
+          "es": "Pan integral artesanal con semillas tostado con jamón cocido, queso fundido y rodajas frescas de tomate.",
+          "pt": "Pão integral artesanal com sementes tostado com presunto cozido, queijo derretido e tomate fresco.",
+          "en": "Toasted seeded whole-grain bread filled with cooked ham, melted cheese and fresh tomato."
+        },
+        "price": 12000,
+        "image": "/src/assets/images/toresco_savory_mbeyu_1795704557969.jpg",
+        "featured": true,
+        "tags": [
+          "salgado"
+        ],
+        "allergens": {
+          "es": "Contiene gluten, semillas y lácteos",
+          "pt": "Contém glúten, sementes e lácteos",
+          "en": "Contains gluten, seeds and dairy"
+        },
+        "variations": [],
+        "sortOrder": 2
+      },
+      {
+        "id": "sal-medialuna-jq",
+        "categoryId": "cat-saladas",
+        "name": {
+          "es": "Medialuna de Jamón y queso",
+          "pt": "Croissant de Presunto e Queijo",
+          "en": "Ham & Cheese Croissant"
+        },
+        "description": {
+          "es": "Medialuna tibia rellena con jamón cocido y queso derretido.",
+          "pt": "Croissant quentinho recheado com presunto cozido e queijo derretido.",
+          "en": "Warm flaky croissant filled with cooked ham and melted cheese."
+        },
+        "price": 4500,
+        "image": "/src/assets/images/toresco_savory_mbeyu_1795704557969.jpg",
+        "tags": [
+          "salgado"
+        ],
+        "allergens": {
+          "es": "Contiene gluten, huevo y lácteos",
+          "pt": "Contém glúten, ovo e lácteos",
+          "en": "Contains gluten, egg and dairy"
+        },
+        "variations": [],
+        "sortOrder": 3
+      },
+      {
+        "id": "sal-mbeyu-gratinado",
+        "categoryId": "cat-saladas",
+        "name": {
+          "es": "Mbeyú con jamón y queso gratinado",
+          "pt": "Mbeyú com presunto e queijo gratinado",
+          "en": "Mbeyú w/ Ham & Gratinated Cheese"
+        },
+        "description": {
+          "es": "Tradicional mbeyú regional de almidón de mandioca y queso, coronado con jamón y queso gratinado.",
+          "pt": "Tradicional mbeyú regional de polvilho e queijo, coberto com presunto e queijo gratinado.",
+          "en": "Traditional cassava starch & cheese flatbread topped with ham and gratinated cheese."
+        },
+        "price": 10000,
+        "image": "/src/assets/images/toresco_savory_mbeyu_1795704557969.jpg",
+        "featured": true,
+        "tags": [
+          "salgado",
+          "sem_gluten"
+        ],
+        "allergens": {
+          "es": "Contiene lácteos · Libre de TACC por ingredientes",
+          "pt": "Contém lácteos · Feito com polvilho",
+          "en": "Contains dairy · Made with cassava flour"
+        },
+        "variations": [],
+        "sortOrder": 4
+      },
+      {
+        "id": "sal-mbeyu-clasico",
+        "categoryId": "cat-saladas",
+        "name": {
+          "es": "Mbeyú clásico",
+          "pt": "Mbeyú clássico",
+          "en": "Classic Mbeyú"
+        },
+        "description": {
+          "es": "Receta tradicional del litoral: almidón de mandioca dorado a la sartén con queso.",
+          "pt": "Receita tradicional regional: massa crocante de polvilho com queijo dourada na chapa.",
+          "en": "Traditional regional recipe: golden crisp cassava starch and cheese flatbread."
+        },
+        "price": 8000,
+        "image": "/src/assets/images/toresco_savory_mbeyu_1795704557969.jpg",
+        "tags": [
+          "salgado",
+          "vegetariano",
+          "sem_gluten"
+        ],
+        "allergens": {
+          "es": "Contiene lácteos · Libre de TACC por ingredientes",
+          "pt": "Contém lácteos · Feito com polvilho",
+          "en": "Contains dairy · Made with cassava flour"
+        },
+        "variations": [],
+        "sortOrder": 5
+      },
+      {
+        "id": "sal-chipitas",
+        "categoryId": "cat-saladas",
+        "name": {
+          "es": "Porción de chipitas 6u.",
+          "pt": "Porção de chipitas (6 un.)",
+          "en": "Cheese Chipitas (6 pcs)"
+        },
+        "description": {
+          "es": "Seis chipitas tibias, crocantes por fuera y suaves por dentro.",
+          "pt": "Seis chipitas quentinhas, crocantes por fora e macias por dentro.",
+          "en": "Six warm regional cheese bites, crisp outside and soft inside."
+        },
+        "price": 6000,
+        "image": "/src/assets/images/toresco_savory_mbeyu_1795704557969.jpg",
+        "tags": [
+          "salgado",
+          "vegetariano",
+          "sem_gluten"
+        ],
+        "allergens": {
+          "es": "Contiene lácteos y huevo",
+          "pt": "Contém lácteos e ovo",
+          "en": "Contains dairy and egg"
+        },
+        "variations": [],
+        "sortOrder": 6
+      },
+      {
+        "id": "combo-pausa-espanola",
+        "categoryId": "cat-combos",
+        "name": {
+          "es": "Pausa Española",
+          "pt": "Pausa Espanhola",
+          "en": "Spanish Pause"
+        },
+        "description": {
+          "es": "Tostada con tomates y oliva + café doble espresso o café con leche.",
+          "pt": "Torrada com tomates e azeite de oliva + café espresso duplo ou café com leite.",
+          "en": "Artisan toast with tomato & olive oil + double espresso or coffee with milk."
+        },
+        "price": 11000,
+        "image": "/src/assets/images/toresco_hero_cafecito_1795704558443.jpg",
+        "featured": true,
+        "tags": [
+          "combo",
+          "cafe",
+          "salgado"
+        ],
+        "allergens": {
+          "es": "Contiene gluten (y lácteos si elegís con leche)",
+          "pt": "Contém glúten (e lácteos se escolher com leite)",
+          "en": "Contains gluten (and dairy if with milk)"
+        },
+        "variations": [
+          {
+            "id": "var-doble-espresso",
+            "label": {
+              "es": "Con Doble Espresso",
+              "pt": "Com Espresso Duplo",
+              "en": "With Double Espresso"
+            },
+            "priceDelta": 0
+          },
+          {
+            "id": "var-cafe-leche",
+            "label": {
+              "es": "Con Café con Leche",
+              "pt": "Com Café com Leite",
+              "en": "With Coffee & Milk"
+            },
+            "priceDelta": 0
+          }
+        ],
+        "sortOrder": 1
+      },
+      {
+        "id": "combo-goloso",
+        "categoryId": "cat-combos",
+        "name": {
+          "es": "Goloso",
+          "pt": "Combo Doce",
+          "en": "Sweet Tooth Combo"
+        },
+        "description": {
+          "es": "Latte especial a elección y porción de torta artesanal.",
+          "pt": "Latte especial à escolha e fatia de torta artesanal.",
+          "en": "Specialty latte of your choice and a slice of artisan cake."
+        },
+        "price": 18000,
+        "image": "/src/assets/images/toresco_pastries_cakes_1795704557820.jpg",
+        "featured": true,
+        "tags": [
+          "combo",
+          "cafe",
+          "doce",
+          "vegetariano"
+        ],
+        "allergens": {
+          "es": "Contiene gluten, huevo y lácteos",
+          "pt": "Contém glúten, ovo e lácteos",
+          "en": "Contains gluten, egg and dairy"
+        },
+        "variations": [
+          {
+            "id": "var-pistacho",
+            "label": {
+              "es": "Latte Pistacho",
+              "pt": "Latte Pistache",
+              "en": "Pistachio Latte"
+            },
+            "priceDelta": 0
+          },
+          {
+            "id": "var-caramel",
+            "label": {
+              "es": "Caramel Latte",
+              "pt": "Caramel Latte",
+              "en": "Caramel Latte"
+            },
+            "priceDelta": 0
+          },
+          {
+            "id": "var-marroc",
+            "label": {
+              "es": "Café Marroc",
+              "pt": "Café Marroc",
+              "en": "Marroc Coffee"
+            },
+            "priceDelta": 0
+          }
+        ],
+        "sortOrder": 2
+      },
+      {
+        "id": "combo-entre-paginas",
+        "categoryId": "cat-combos",
+        "name": {
+          "es": "Entre páginas",
+          "pt": "Entre Páginas",
+          "en": "Between the Pages"
+        },
+        "description": {
+          "es": "Latte o jugo de naranja + Tostado de pan integral con semillas, jamón cocido, queso y tomate.",
+          "pt": "Latte ou suco de laranja + Misto de pão integral com sementes, presunto cozido, queijo e tomate.",
+          "en": "Latte or orange juice + Seeded whole-grain toastie with cooked ham, cheese and tomato."
+        },
+        "price": 18000,
+        "image": "/src/assets/images/toresco_savory_mbeyu_1795704557969.jpg",
+        "featured": true,
+        "tags": [
+          "combo",
+          "salgado"
+        ],
+        "allergens": {
+          "es": "Contiene gluten, semillas y lácteos",
+          "pt": "Contém glúten, sementes e lácteos",
+          "en": "Contains gluten, seeds and dairy"
+        },
+        "variations": [
+          {
+            "id": "var-latte",
+            "label": {
+              "es": "Con Latte",
+              "pt": "Com Latte",
+              "en": "With Latte"
+            },
+            "priceDelta": 0
+          },
+          {
+            "id": "var-jugo",
+            "label": {
+              "es": "Con Jugo de Naranja",
+              "pt": "Com Suco de Laranja",
+              "en": "With Orange Juice"
+            },
+            "priceDelta": 0
+          }
+        ],
+        "sortOrder": 3
+      },
+      {
+        "id": "shop-cuartos-cafe",
+        "categoryId": "cat-coffeeshop",
+        "name": {
+          "es": "Cuartos de café de especialidad",
+          "pt": "Pacotes 250g de café especial",
+          "en": "250g Specialty Coffee Beans"
+        },
+        "description": {
+          "es": "Bolsas de 250g de café de especialidad en grano o molido (consultar orígenes disponibles).",
+          "pt": "Pacotes de 250g de café de especialidade em grãos ou moído (consultar origens disponíveis).",
+          "en": "250g bags of specialty coffee beans, whole or ground (ask for available origins)."
+        },
+        "price": 0,
+        "consultPrice": true,
+        "image": "/src/assets/images/toresco_hero_cafecito_1795704558443.jpg",
+        "tags": [
+          "cafe",
+          "vegano",
+          "sem_gluten"
+        ],
+        "allergens": {
+          "es": "100% Café de especialidad",
+          "pt": "100% Café especial",
+          "en": "100% Specialty Coffee"
+        },
+        "variations": [
+          {
+            "id": "var-grano",
+            "label": {
+              "es": "En grano",
+              "pt": "Em grãos",
+              "en": "Whole bean"
+            },
+            "priceDelta": 0
+          },
+          {
+            "id": "var-molido",
+            "label": {
+              "es": "Molido para filtro/espresso",
+              "pt": "Moído para filtro/espresso",
+              "en": "Ground"
+            },
+            "priceDelta": 0
+          }
+        ],
+        "sortOrder": 1
+      },
+      {
+        "id": "shop-vaso-toresco",
+        "categoryId": "cat-coffeeshop",
+        "name": {
+          "es": "Vaso TORESCO con 1 carga gratis",
+          "pt": "Copo TORESCO com 1 café grátis",
+          "en": "TORESCO Reusable Cup + 1 Free Fill"
+        },
+        "description": {
+          "es": "Vaso térmico reutilizable oficial TORESCO e incluye tu primera carga de café sin cargo.",
+          "pt": "Copo térmico reutilizável oficial TORESCO com seu primeiro café incluso grátis.",
+          "en": "Official TORESCO reusable thermal cup including your first coffee fill free."
+        },
+        "price": 15000,
+        "image": "/src/assets/images/toresco_specialty_coffee_1795704556188.jpg",
+        "tags": [
+          "cafe",
+          "vegano",
+          "sem_gluten"
+        ],
+        "allergens": {
+          "es": "Incluye 1 carga gratis",
+          "pt": "Inclui 1 recarga grátis",
+          "en": "Includes 1 free fill"
+        },
+        "variations": [],
+        "sortOrder": 2
+      }
+    ]
+  },
+  "ownerAuth": null,
+  "vapidKeys": {
+    "publicKey": "BFGatCYoiUKaoRRdODbw2SS07cuRf5VoElROvctrz8GCHxOBnU2gCeUUAn_IY7wtSrsrFRqKbjABRxZCwVxsX60",
+    "privateKey": "V375UbgVvpvM09WtrRlos2l4KdzHTgjHXTBvzmKu1qI"
+  },
+  "pushSubscriptions": []
+}
