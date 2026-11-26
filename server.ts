@@ -10,7 +10,8 @@ import type { LiveAlert, MenuCategory, MenuDatabase, MenuItem, Promo, StoreInfo 
 dotenv.config();
 
 const PORT = process.env.NODE_ENV === 'production' ? Number(process.env.PORT) || 3000 : 3000;
-const DATA_DIR = path.resolve(process.cwd(), 'data');
+const IS_VERCEL = Boolean(process.env.VERCEL);
+const DATA_DIR = IS_VERCEL ? '/tmp/toresco-data' : path.resolve(process.cwd(), 'data');
 const STORE_PATH = path.join(DATA_DIR, 'toresco-store.json');
 const SESSION_SECRET = process.env.SESSION_SECRET || crypto.randomBytes(32).toString('hex');
 
@@ -195,8 +196,9 @@ function broadcastStats() {
   });
 }
 
-async function startServer() {
-  const app = express();
+const app = express();
+
+function registerApi() {
   app.set('trust proxy', 1);
   app.use(express.json({ limit: '6mb' }));
 
@@ -510,6 +512,11 @@ async function startServer() {
     });
   });
 
+}
+
+async function startServer() {
+  registerApi();
+
   // Vite dev middleware or static dist serving
   const isProd = process.env.NODE_ENV === 'production';
   if (!isProd) {
@@ -532,7 +539,14 @@ async function startServer() {
   });
 }
 
-startServer().catch((err) => {
-  console.error('Server failed to start:', err);
-  process.exit(1);
-});
+if (IS_VERCEL) {
+  // On Vercel, static files are served by the CDN; this app only handles /api/*.
+  registerApi();
+} else {
+  startServer().catch((err) => {
+    console.error('Server failed to start:', err);
+    process.exit(1);
+  });
+}
+
+export default app;
